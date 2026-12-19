@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>indo__manga</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#/" aria-label="indo__manga"
+          ><img src="/logo.png" alt="indo__manga"
+        /></a>
+        <nav class="menu">
+          <a href="#/bookmarks">Bookmark</a>
+          <a href="#/">Daftar Komik</a>
+          <a href="#/">DL PDF</a>
+          <a href="#/">Discord</a>
+          <a href="#/">Telegram</a>
+          <a href="#/">Tanpa Iklan</a>
+          <a href="#/">Aplikasi Nonton Anime</a>
+        </nav>
+        <form class="search" id="search" role="search">
+          <input
+            name="q"
+            type="text"
+            placeholder="Cari Komik"
+            autocomplete="off"
+            aria-label="Cari manga"
+          />
+          <button type="submit" aria-label="Cari">
+            <svg
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            >
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
+          </button>
+        </form>
+        <div id="nav"></div>
+      </div>
+    </header>
+    <div id="toast" class="toast hidden"></div>
+    <section class="mobile-home" aria-label="Jelajahi komik" hidden>
+      <nav class="mobile-categories" aria-label="Kategori komik">
+        <a href="#/komik">Daftar Komik</a><a href="#/komik?sort=popular">Komik Populer</a>
+        <a href="#/komik?sort=new">Komik Baru</a><a href="#/komik?filter=genre">Genre</a>
+        <a href="#/komik?status=ongoing">Ongoing</a><a href="#/komik?status=completed">Completed</a>
+        <a href="#/komik?type=Manhwa">Manhwa</a><a href="#/komik?type=Manga">Manga</a>
+        <a href="#/komik?sort=rating">Rating Tertinggi</a><a class="saved" href="#/bookmarks">★ Bookmark Saya</a>
+      </nav>
+      <div class="mobile-banners">
+        <a href="#/komik?sort=popular"><strong>Komik populer</strong><span>Lihat komik ↗</span></a>
+        <a href="#/komik?sort=new"><strong>Baru di katalog</strong><span>Jelajahi ↗</span></a>
+      </div>
+      <section class="mobile-popular" hidden aria-labelledby="popular-title">
+        <div class="shelf-heading"><h2 id="popular-title">Terpopuler hari ini</h2><a href="#/komik?sort=today" aria-label="Lihat semua komik terpopuler hari ini">→</a></div>
+        <div class="popular-track"></div>
+      </section>
+    </section>
+    <main id="app" class="container"></main>
+    <nav class="mobile-tabs" aria-label="Navigasi utama">
+      <a href="#/" data-tab="home"><svg viewBox="0 0 24 24"><path d="m2 11 10-8 10 8M5 10v11h5v-7h4v7h5V10"/></svg>Home</a>
+      <a href="#/bookmarks" data-tab="bookmarks"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Bookmark</a>
+      <a href="#/komik" data-tab="catalog"><svg viewBox="0 0 24 24"><path d="M5 3h15v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m-2 15q0-2 3-2h13M14 3v8l2-2 2 2V3"/></svg>All Komik</a>
+    </nav>
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="#/">Beranda</a>
+        <a href="#/">Daftar Komik</a>
+        <a href="#/bookmarks">Bookmark</a>
+        <a href="#/">Contact</a>
+      </div>
+      <div class="footer-text">
+        <p>
+          Semua komik di website ini hanya preview dari komik aslinya, mungkin
+          terdapat banyak kesalahan bahasa, nama tokoh, dan alur cerita. Untuk
+          versi aslinya, silahkan beli komiknya jika tersedia di kotamu.
+        </p>
+        <p>
+          Data metadata komik berasal dari
+          <a href="https://anilist.co" target="_blank" rel="noopener noreferrer"
+            >AniList</a
+          >.
+        </p>
+        <p>© indo__manga</p>
+      </div>
+    </footer>
+    <button id="to-top" class="to-top hidden" aria-label="Kembali ke atas">
+      <svg
+        viewBox="0 0 24 24"
+        width="20"
+        height="20"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="m6 15 6-6 6 6" />
+      </svg>
+    </button>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
